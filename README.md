@@ -1,5 +1,11 @@
 # Mini RAG Construction Assistant
 
+## Demo
+
+Below is an example of the **Mini RAG Construction Assistant** answering a question using retrieved document context.
+
+![Chatbot Demo](demo.png)
+
 This project implements a **Retrieval-Augmented Generation (RAG)** system for answering questions about a construction marketplace using internal documents.
 
 The assistant retrieves relevant information from internal documents and generates grounded answers using a Large Language Model.
